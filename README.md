@@ -9,6 +9,8 @@ This repo focuses on interface proof and module clarity. It uses real screenshot
 - [Module notes](docs/module-notes.md)
 - [Public scope](docs/public-scope.md)
 
+![nerdHRIS foundation map](assets/infographics/overview.svg)
+
 ## What this showcase covers
 
 - Dashboard overview
