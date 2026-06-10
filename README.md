@@ -4,6 +4,11 @@ Public-safe case study and screenshot showcase for nerdHRIS, an Arabic-first hum
 
 This repo focuses on interface proof and module clarity. It uses real screenshots captured from a safe local copy running with its demo-session path, so the public surface shows actual application behavior without exposing employee data, secrets, or business-specific policies.
 
+## Supporting docs
+
+- [Module notes](docs/module-notes.md)
+- [Public scope](docs/public-scope.md)
+
 ## What this showcase covers
 
 - Dashboard overview
