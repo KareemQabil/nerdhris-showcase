@@ -11,6 +11,21 @@ This repo focuses on interface proof and module clarity. It uses real screenshot
 - Payroll overview
 - Product framing for attendance, settings, and HR operations
 
+## Why this product exists
+
+nerdHRIS is aimed at the practical foundation of internal HR operations:
+
+- keeping employee records clear and navigable
+- making attendance and daily activity visible
+- preparing payroll from structured operational inputs
+- giving settings, departments, roles, and policies a coherent home
+
+## Who this product is for
+
+- HR administrators who maintain employee records and organizational structure
+- operations or department managers who need employee and attendance visibility
+- payroll operators who need a clear run-state and review surface
+
 ## Product direction
 
 nerdHRIS is structured around practical HR operations rather than decorative UI:
@@ -22,6 +37,17 @@ nerdHRIS is structured around practical HR operations rather than decorative UI:
 - Arabic-first dashboard and workspace patterns
 
 ## Module map
+
+| Module | Public signal available here |
+| --- | --- |
+| Settings | Named in the dashboard and system map |
+| Employees | Real screenshot in this repo |
+| Attendance | Present in the route structure and module framing |
+| Payroll | Real screenshot in this repo |
+| Session and auth flow | Present in the app structure, not shown publicly here |
+| Device or webhook integration path | Present in the code surface, not shown publicly here |
+
+## Module dependency map
 
 ```mermaid
 flowchart LR
@@ -66,6 +92,13 @@ Shows the payroll page, cycle state, and payroll-run framing.
 
 ![nerdHRIS payroll](assets/screenshots/nerdhris-payroll.png)
 
+## What the evidence proves
+
+- the product already has a coherent Arabic-first shell rather than isolated demo pages
+- employees and payroll are treated as operational modules with their own page-level framing
+- the public proof is tied to realistic internal-system concerns, not generic admin UI styling
+- the system direction is foundation-first: settings, employees, attendance, and payroll before expansion
+
 ## Public vs private boundary
 
 Public here:
@@ -80,6 +113,14 @@ Kept private by design:
 - production access rules
 - business-specific HR policy logic
 - internal credentials and deployment configuration
+
+## What can be added later
+
+Future public-safe additions can include:
+
+- sanitized screenshots for attendance or employee-detail flows
+- an architecture note around session handling, demo mode, and data boundaries
+- public documentation around Arabic-first HR workspace patterns
 
 ## Related direction
 
