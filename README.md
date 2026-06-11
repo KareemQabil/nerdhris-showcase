@@ -1,8 +1,8 @@
 # nerdHRIS Showcase
 
-Public-safe case study and screenshot showcase for nerdHRIS, an Arabic-first human resources information system direction.
+Public-safe case study for nerdHRIS, an Arabic-first human resources information system direction.
 
-This repo focuses on interface proof and module clarity. It uses real screenshots captured from a safe local copy running with its demo-session path, so the public surface shows actual application behavior without exposing employee data, secrets, or business-specific policies.
+This repo is focused on interface proof, module clarity, and system framing. The screenshots come from a safe demo-oriented local copy so the public layer can show real application surfaces without exposing employee data, credentials, or business-specific HR policy logic.
 
 ## Supporting docs
 
@@ -11,123 +11,98 @@ This repo focuses on interface proof and module clarity. It uses real screenshot
 
 ![nerdHRIS foundation map](assets/infographics/overview.svg)
 
-## What this showcase covers
+## What this showcase demonstrates
 
-- Dashboard overview
-- Employee directory
-- Payroll overview
-- Product framing for attendance, settings, and HR operations
+- Arabic-first internal-system shell
+- employee records and directory structure
+- payroll review surface
+- product framing for attendance, settings, and organizational operations
 
-## Why this product exists
+## Product framing
 
-nerdHRIS is aimed at the practical foundation of internal HR operations:
+nerdHRIS is aimed at the foundational HR workflow layer:
 
-- keeping employee records clear and navigable
-- making attendance and daily activity visible
-- preparing payroll from structured operational inputs
-- giving settings, departments, roles, and policies a coherent home
+- employee records need to be navigable and operationally useful
+- attendance needs to sit close to staffing reality
+- payroll review needs visible cycle state, not hidden spreadsheets
+- settings, policies, departments, and roles need a coherent administrative home
 
-## Who this product is for
-
-- HR administrators who maintain employee records and organizational structure
-- operations or department managers who need employee and attendance visibility
-- payroll operators who need a clear run-state and review surface
-
-## Product direction
-
-nerdHRIS is structured around practical HR operations rather than decorative UI:
-
-- employee master records
-- attendance visibility
-- payroll cycle handling
-- settings, policy, and organizational structure
-- Arabic-first dashboard and workspace patterns
-
-## Module map
-
-| Module | Public signal available here |
-| --- | --- |
-| Settings | Named in the dashboard and system map |
-| Employees | Real screenshot in this repo |
-| Attendance | Present in the route structure and module framing |
-| Payroll | Real screenshot in this repo |
-| Session and auth flow | Present in the app structure, not shown publicly here |
-| Device or webhook integration path | Present in the code surface, not shown publicly here |
-
-## Module dependency map
+## Module relationship
 
 ```mermaid
 flowchart LR
-    A[Settings] --> B[Employees]
+    A[Settings and company structure] --> B[Employees]
     B --> C[Attendance]
     C --> D[Payroll]
-    A --> E[Company structure and roles]
-    B --> F[Employee lifecycle]
-    D --> G[Payroll runs and payslip review]
+    A --> E[Roles and policy controls]
 ```
 
-## Rollout path
+## Screenshot walkthrough
 
-```mermaid
-flowchart TD
-    A[Foundation modules] --> B[Settings]
-    A --> C[Employees]
-    A --> D[Attendance]
-    A --> E[Payroll]
-    C --> F[Employee directory and profiles]
-    D --> G[Daily logs and anomalies]
-    E --> H[Payroll cycles and review]
-```
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/screenshots/nerdhris-dashboard.png" alt="nerdHRIS dashboard" width="100%" />
+      <br />
+      <strong>1. Dashboard shell</strong>
+      <br />
+      The dashboard establishes the workspace pattern: Arabic-first layout, module overview, and internal-system framing rather than generic admin styling.
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/screenshots/nerdhris-employees.png" alt="nerdHRIS employees directory" width="100%" />
+      <br />
+      <strong>2. Employees directory</strong>
+      <br />
+      The employee surface is where the product starts proving HR depth. Directory state, staffing records, and profile-oriented operations are positioned as the center of the system.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/screenshots/nerdhris-payroll.png" alt="nerdHRIS payroll surface" width="100%" />
+      <br />
+      <strong>3. Payroll overview</strong>
+      <br />
+      Payroll is treated as its own working module with cycle framing and review orientation, which is a stronger signal than a generic finance widget.
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/screenshots/nerdhris-dashboard.png" alt="nerdHRIS foundation modules" width="100%" />
+      <br />
+      <strong>4. Foundation-first system scope</strong>
+      <br />
+      Repeating the shell here is intentional: the public evidence shows a product direction built from settings, employees, attendance, and payroll outward instead of trying to appear broad without fundamentals.
+    </td>
+  </tr>
+</table>
 
-## Screenshot gallery
+## What the screenshots prove
 
-### Dashboard
-
-Shows the Arabic-first dashboard shell, readiness framing, and top-level operational overview.
-
-![nerdHRIS dashboard](assets/screenshots/nerdhris-dashboard.png)
-
-### Employees directory
-
-Shows the employee list surface with Arabic content, directory status, and staffing overview.
-
-![nerdHRIS employees](assets/screenshots/nerdhris-employees.png)
-
-### Payroll overview
-
-Shows the payroll page, cycle state, and payroll-run framing.
-
-![nerdHRIS payroll](assets/screenshots/nerdhris-payroll.png)
-
-## What the evidence proves
-
-- the product already has a coherent Arabic-first shell rather than isolated demo pages
-- employees and payroll are treated as operational modules with their own page-level framing
-- the public proof is tied to realistic internal-system concerns, not generic admin UI styling
-- the system direction is foundation-first: settings, employees, attendance, and payroll before expansion
+- the system already has a coherent Arabic-first internal workspace shell
+- employees and payroll are handled as real modules, not placeholder cards
+- the public layer is tied to internal-system concerns rather than generic dashboard aesthetics
+- the HR product direction is foundation-first and operationally structured
 
 ## Public vs private boundary
 
 Public here:
 
 - screenshots from the demo-safe surface
-- product and module framing
-- architecture-level narrative
+- product framing
+- module and architecture narrative
 
 Kept private by design:
 
 - real employee data
 - production access rules
 - business-specific HR policy logic
-- internal credentials and deployment configuration
+- deployment configuration and credentials
 
 ## What can be added later
 
 Future public-safe additions can include:
 
-- sanitized screenshots for attendance or employee-detail flows
-- an architecture note around session handling, demo mode, and data boundaries
-- public documentation around Arabic-first HR workspace patterns
+- attendance screenshots
+- employee detail flows
+- deeper notes around session handling, demo mode, and data boundaries
 
 ## Related direction
 
