@@ -18,6 +18,12 @@ This repo is focused on interface proof, module clarity, and system framing. The
 - payroll review surface
 - product framing for attendance, settings, and organizational operations
 
+## What this repo proves publicly
+
+- the product direction is centered on real internal operations, not generic dashboard styling
+- employees and payroll are already treated as distinct workflow modules
+- the Arabic-first shell is part of the product identity from the start
+
 ## Product framing
 
 nerdHRIS is aimed at the foundational HR workflow layer:
@@ -64,15 +70,17 @@ flowchart LR
       <br />
       Payroll is treated as its own working module with cycle framing and review orientation, which is a stronger signal than a generic finance widget.
     </td>
-    <td width="50%" valign="top">
-      <img src="assets/screenshots/nerdhris-dashboard.png" alt="nerdHRIS foundation modules" width="100%" />
-      <br />
-      <strong>4. Foundation-first system scope</strong>
-      <br />
-      Repeating the shell here is intentional: the public evidence shows a product direction built from settings, employees, attendance, and payroll outward instead of trying to appear broad without fundamentals.
-    </td>
   </tr>
 </table>
+
+## Foundation-first scope
+
+The public evidence is intentionally narrow but coherent:
+
+- settings and organizational structure set the system boundary
+- employees establish the operational record layer
+- attendance is implied as the bridge between people data and payroll state
+- payroll closes the loop as a working administrative output, not a decorative summary
 
 ## What the screenshots prove
 
